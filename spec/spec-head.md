@@ -1,4 +1,4 @@
-# Spec-Up-T Demo
+# Draft version two of Governance Metamodel
 
 ## Intro
 
